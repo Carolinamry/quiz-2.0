@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="description" content="Quiz interativo para programadores iniciantes">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz para programadores</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Quiz para programadores</h1>
+</header>
+
+<main id="quiz-app">
+
+  <!-- INÍCIO -->
+  <section id="intro" class="card">
+    <h2>Sobre o quiz!</h2>
+    <p>Teste seus conhecimentos com 10 perguntas sobre tecnologia e programação.</p>
+    <p>No final, você verá sua pontuação e um gabarito completo mostrando onde errou.</p>
+    <button id="start-btn">Iniciar Quiz</button>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="card hidden">
+    <div id="progress">
+      Pergunta <span id="current">1</span> / <span id="total">10</span>
+    </div>
+ 
+
+    <div id="question-area">
+      <h2 id="question-title"></h2>
+      <div id="options"></div>
+    </div>
+
+    <div class="controls">
+      <button id="prev-btn" class="btn">Anterior</button>
+      <button id="next-btn" class="btn">Próxima</button>
+    </div>
+  </section>
+
+  <!-- RESULTADO -->
+  <section id="result" class="card hidden">
+    <h2>Resultado</h2>
+    <p id="result-text"></p>
+    <p id="result-details"></p>
+
+    <h3>Gabarito personalizado</h3>
+    <div id="errors"></div>
+
+    <button id="retry-btn" class="btn">Refazer quiz</button>
+  </section>
+
+</main>
+
+<footer>
+  <p>Quiz de programação © Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
